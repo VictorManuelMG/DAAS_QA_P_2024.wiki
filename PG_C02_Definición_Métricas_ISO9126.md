@@ -59,15 +59,15 @@
 
 <br>
 
-| Nombre medida 6      | 						  |
+| Nombre medida 6      | Configuración de reglas/issue/heurísticas de calidad 						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Permite configurar reglas/issue/heurísticas de calidad?                          |
+| Método de aplicación | Saber si existe la posibilidad de configurarlas                        |
+| Medición fórmula     | X = R.<br>R = (True/False)                         |
+| Interpretación       | True si permite configurar y False en caso contrario                        |
+| Tipo escala          | Nominal                         |
+| Tipo medida          | R = Boolean                         |
+| Fuente de medición   | Herramienta            |
 
 <br>
 

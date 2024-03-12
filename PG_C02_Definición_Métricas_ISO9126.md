@@ -33,15 +33,15 @@
 | Fuente de medición   | Manual de la herramienta                         |
 
 
-| Nombre medida 4      | 						  |
+| Nombre medida 4      | Número de métricas de código que calcula						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Cuantas metricas de codigo tiene?                         |
+| Método de aplicación | Contar el numero de metricas de codigo                         |
+| Medición fórmula     | X = MC.<br>MC = Numero de metricas de codigo                         |
+| Interpretación       | 0 <= X. Cuanto mayor mejor                         |
+| Tipo escala          | Nominal                         |
+| Tipo medida          | MC = Count                         |
+| Fuente de medición   | Herramienta                         |
 
 
 | Nombre medida 5      | 						  |

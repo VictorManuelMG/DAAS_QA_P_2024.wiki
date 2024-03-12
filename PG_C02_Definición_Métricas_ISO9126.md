@@ -1,5 +1,5 @@
 
-| Nombre medida 1      | 						  |
+| Lenguaje de programación sobre los que trabajan     | 						  |
 |----------------------|--------------------------|
 | Propósito            |                          |
 | Método de aplicación |                          |

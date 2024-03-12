@@ -1,9 +1,9 @@
 
 | Nombre medida 1      | Lenguaje de programación sobre los que trabajan						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
+| Propósito            | ¿Cuantos lenguajes soporta la herramienta?                         |
+| Método de aplicación | Contar los lenguajes que soporta                         |
+| Medición fórmula     | X = LP. <br>LP = Lenguajes de programacion                         |
 | Interpretación       |                          |
 | Tipo escala          |                          |
 | Tipo medida          |                          |

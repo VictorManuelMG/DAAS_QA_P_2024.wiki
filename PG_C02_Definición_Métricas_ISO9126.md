@@ -83,7 +83,19 @@
 
 <br>
 
-| Nombre medida 8      | Exportación de resultados  (cvs/html/xml)			  |
+| Nombre medida 8      | Número de indicadores gráficos con los que trabaja			  |
+|----------------------|--------------------------|
+| Propósito            | ¿Con cuanto indicadores graficos cuenta la herramienta?                       |
+| Método de aplicación | Contar los indicadores graficos                         |
+| Medición fórmula     | X = IG.<br> IG = Numero de indicadores graficos                         |
+| Interpretación       | 0 <= X. Cuanto mayor mejor                         |
+| Tipo escala          | Absoluto                         |
+| Tipo medida          | IG = Count                         |
+| Fuente de medición   | Herramienta             |
+
+<br>
+
+| Nombre medida 9      | Número de indicadores gráficos con los que trabaja			  |
 |----------------------|--------------------------|
 | Propósito            | ¿En cuantos formatos nos permite exportar?                        |
 | Método de aplicación | Contar en cuantos formatos nos permite exportar                         |

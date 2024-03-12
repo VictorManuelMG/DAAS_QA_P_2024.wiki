@@ -26,7 +26,7 @@
 |----------------------|--------------------------|
 | Propósito            | ¿Accesible independientemente o desde servicio on cloud?                         |
 | Método de aplicación | Conocer si es independiente o sólo accesible desde servicio on cloud                         |
-| Medición fórmula     | X = A.<br>A=(True/False)                         |
+| Medición fórmula     | X = A.<br>A = (True/False)                         |
 | Interpretación       | True si es independiente y False si sólo es accesible desde servicio on cloud	                         |
 | Tipo escala          | Nominal                         |
 | Tipo medida          | A = Boolean                         |

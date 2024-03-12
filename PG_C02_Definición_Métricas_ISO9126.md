@@ -4,10 +4,10 @@
 | Propósito            | ¿Cuantos lenguajes soporta la herramienta?                         |
 | Método de aplicación | Contar los lenguajes que soporta                         |
 | Medición fórmula     | X = LP. <br>LP = Lenguajes de programacion                         |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Interpretación       | 0 <= X. Cuanto mayor mejor                         |
+| Tipo escala          | Nominal                         |
+| Tipo medida          | Count                         |
+| Fuente de medición   | Manual de la herramienta                         |
 
 
 

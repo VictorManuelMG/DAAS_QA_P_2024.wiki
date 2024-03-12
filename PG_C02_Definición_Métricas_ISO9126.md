@@ -73,4 +73,4 @@
 | Interpretación       |                          |
 | Tipo escala          |                          |
 | Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Fuente de medición   |                           |

@@ -11,7 +11,7 @@
 
 
 
-| Nombre medida 2      | 						  |
+| Nombre medida 2      | Integracion con repositorios de gestion de proyectos						  |
 |----------------------|--------------------------|
 | Propósito            |                          |
 | Método de aplicación |                          |

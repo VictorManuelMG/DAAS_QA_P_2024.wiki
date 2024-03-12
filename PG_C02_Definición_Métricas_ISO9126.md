@@ -71,7 +71,19 @@
 
 <br>
 
-| Nombre medida 7      | Exportación de resultados						  |
+| Nombre medida 7      | Exportación de resultados  (cvs/html/xml)			  |
+|----------------------|--------------------------|
+| Propósito            | ¿En cuantos formatos nos permite exportar?                        |
+| Método de aplicación | Contar en cuantos formatos nos permite exportar                         |
+| Medición fórmula     | X = E.<br> E = Numero de formatos de exportacion                         |
+| Interpretación       | 0 <= X => 3. Cuanto mayor mejor                         |
+| Tipo escala          | Nominal                         |
+| Tipo medida          | E = Count                         |
+| Fuente de medición   | Herramienta             |
+
+<br>
+
+| Nombre medida 8      | Exportación de resultados  (cvs/html/xml)			  |
 |----------------------|--------------------------|
 | Propósito            | ¿En cuantos formatos nos permite exportar?                        |
 | Método de aplicación | Contar en cuantos formatos nos permite exportar                         |

@@ -71,14 +71,14 @@
 
 <br>
 
-| Nombre medida 7     | 						  |
+| Nombre medida 7      | Exportación de resultados						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿En cuantos formatos nos permite exportar?                        |
+| Método de aplicación | Contar en cuantos formatos nos permite exportar                         |
+| Medición fórmula     | X = E.<br> E = Numero de formatos de exportacion                         |
+| Interpretación       | 0 <= X => 3. Cuanto mayor mejor                         |
+| Tipo escala          | Nominal                         |
+| Tipo medida          | E = Count                         |
+| Fuente de medición   | Herramienta             |
 
 <br>

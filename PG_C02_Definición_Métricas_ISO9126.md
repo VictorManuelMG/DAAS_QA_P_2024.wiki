@@ -9,7 +9,7 @@
 | Tipo medida          | LP = Count                         |
 | Fuente de medición   | Manual de la herramienta                         |
 
-
+<br>
 
 | Nombre medida 2      | Integracion con repositorios de gestion de proyectos						  |
 |----------------------|--------------------------|
@@ -21,6 +21,7 @@
 | Tipo medida          | F = Count                         |
 | Fuente de medición   | Manual de la herramienta                         |
 
+<br>
 
 | Nombre medida 3      | Herramienta independiente o sólo accesible desde servicio on cloud						  |
 |----------------------|--------------------------|
@@ -32,6 +33,7 @@
 | Tipo medida          | A = Boolean                         |
 | Fuente de medición   | Manual de la herramienta                         |
 
+<br>
 
 | Nombre medida 4      | Número de métricas de código que calcula						  |
 |----------------------|--------------------------|
@@ -43,17 +45,19 @@
 | Tipo medida          | MC = Count                         |
 | Fuente de medición   | Herramienta                         |
 
+<br>
 
-| Nombre medida 5      | 						  |
+| Nombre medida 5      | Número de características ISO/IEC 25000						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Con cuantas caracteristicas ISO/IEC 25000 cuenta?                         |
+| Método de aplicación | Contar cuantas caracteristicas ISO/IEC 25000 tiene                         |
+| Medición fórmula     | X = CI<br>CI = Numero de caracteristicas ISO/IEC 25000                         |
+| Interpretación       | 0 <= X => 8                         |
+| Tipo escala          | Absoluto                        |
+| Tipo medida          | CI = Count                         |
+| Fuente de medición   | Manual de la herramienta                         |
 
+<br>
 
 | Nombre medida 6      | 						  |
 |----------------------|--------------------------|
@@ -65,6 +69,8 @@
 | Tipo medida          |                          |
 | Fuente de medición   |                          |
 
+<br>
+
 | Nombre medida 7     | 						  |
 |----------------------|--------------------------|
 | Propósito            |                          |
@@ -73,4 +79,6 @@
 | Interpretación       |                          |
 | Tipo escala          |                          |
 | Tipo medida          |                          |
-| Fuente de medición   |                         |
+| Fuente de medición   |                          |
+
+<br>

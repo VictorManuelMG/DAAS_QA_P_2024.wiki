@@ -22,15 +22,15 @@
 | Fuente de medición   | Manual de la herramienta                         |
 
 
-| Nombre medida 3      | 						  |
+| Nombre medida 3      | Herramienta independiente o sólo accesible desde servicio on cloud						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Accesible independientemente o desde servicio on cloud?                         |
+| Método de aplicación | Conocer si es independiente o sólo accesible desde servicio on cloud                         |
+| Medición fórmula     | X = A.<br>A=(True/False)                         |
+| Interpretación       | True si es independiente y False si sólo es accesible desde servicio on cloud	                         |
+| Tipo escala          | Nominal                         |
+| Tipo medida          | A = Boolean                         |
+| Fuente de medición   | Manual de la herramienta                         |
 
 
 | Nombre medida 4      | 						  |

@@ -95,14 +95,14 @@
 
 <br>
 
-| Nombre medida 9      | Número de indicadores gráficos con los que trabaja			  |
+| Nombre medida 9      | ¿Qué tipo de licencia tiene la aplicación?			  |
 |----------------------|--------------------------|
-| Propósito            | ¿En cuantos formatos nos permite exportar?                        |
-| Método de aplicación | Contar en cuantos formatos nos permite exportar                         |
-| Medición fórmula     | X = E.<br> E = Numero de formatos de exportacion                         |
-| Interpretación       | 0 <= X => 3. Cuanto mayor mejor                         |
+| Propósito            | ¿Tiene licencia de pago o es gratuita?                        |
+| Método de aplicación | Comprobar el tipo de licencia                         |
+| Medición fórmula     | X = L.<br>L = (True/False)                         |
+| Interpretación       | True si es gratuita y False si es de pago                       |
 | Tipo escala          | Nominal                         |
-| Tipo medida          | E = Count                         |
-| Fuente de medición   | Herramienta             |
+| Tipo medida          | L = Boolean                         |
+| Fuente de medición   | Manual de la herramienta             |
 
 <br>

@@ -1,5 +1,5 @@
 
-| Lenguaje de programación sobre los que trabajan     | 						  |
+| Nombre medida 1      | 						  |
 |----------------------|--------------------------|
 | Propósito            |                          |
 | Método de aplicación |                          |
@@ -73,4 +73,4 @@
 | Interpretación       |                          |
 | Tipo escala          |                          |
 | Tipo medida          |                          |
-| Fuente de medición   |                           |
+| Fuente de medici ón   |                           |

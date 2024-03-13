@@ -11,9 +11,9 @@
 
 <br>
 
-| Nombre medida 2      | Integración con repositorios de gestión de proyectos						  |
+| Nombre medida 2      | Integración con repositorios de gestión de proyectos(Github, Bitbucket, GitLab) 					  |
 |----------------------|--------------------------|
-| Propósito            | ¿Cuántas funcionalidades tiene para la integración? (Github, Bitbucket, GitLab)                       |
+| Propósito            | ¿Cuántas funcionalidades tiene para la integración?                       |
 | Método de aplicación | Contar las funcionalidades para la integración                         |
 | Medición fórmula     | X = F.<br> F = Número de funcionalidades                         |
 | Interpretación       | 0 <= X. Cuanto mayor mejor                         |

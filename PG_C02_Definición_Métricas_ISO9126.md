@@ -1,9 +1,9 @@
 
 | Nombre medida 1      | Lenguaje de programación sobre los que trabajan						  |
 |----------------------|--------------------------|
-| Propósito            | ¿Cuantos lenguajes soporta la herramienta?                         |
+| Propósito            | ¿Cuántos lenguajes soporta la herramienta?                         |
 | Método de aplicación | Contar los lenguajes que soporta                         |
-| Medición fórmula     | X = LP. <br>LP = Lenguajes de programacion                         |
+| Medición fórmula     | X = LP. <br>LP = Lenguajes de programación                         |
 | Interpretación       | 0 <= X. Cuanto mayor mejor                         |
 | Tipo escala          | Nominal                         |
 | Tipo medida          | LP = Count                         |
@@ -11,11 +11,11 @@
 
 <br>
 
-| Nombre medida 2      | Integracion con repositorios de gestion de proyectos						  |
+| Nombre medida 2      | Integración con repositorios de gestión de proyectos						  |
 |----------------------|--------------------------|
-| Propósito            | ¿Cuantas funcionalidades tiene para la integracion?                         |
-| Método de aplicación | Contar las funcionalidades para la integracion                         |
-| Medición fórmula     | X = F.<br> F = Numero de funcionalidades                         |
+| Propósito            | ¿Cuántas funcionalidades tiene para la integración?                         |
+| Método de aplicación | Contar las funcionalidades para la integración                         |
+| Medición fórmula     | X = F.<br> F = Número de funcionalidades                         |
 | Interpretación       | 0 <= X. Cuanto mayor mejor                         |
 | Tipo escala          | Nominal                         |
 | Tipo medida          | F = Count                         |
@@ -37,9 +37,9 @@
 
 | Nombre medida 4      | Número de métricas de código que calcula						  |
 |----------------------|--------------------------|
-| Propósito            | ¿Cuantas metricas de codigo tiene?                         |
-| Método de aplicación | Contar el numero de metricas de codigo                         |
-| Medición fórmula     | X = MC.<br>MC = Numero de metricas de codigo                         |
+| Propósito            | ¿Cuántas métricas de código tiene?                         |
+| Método de aplicación | Contar el número de métricas de código                         |
+| Medición fórmula     | X = MC.<br>MC = Número de métricas de código                         |
 | Interpretación       | 0 <= X. Cuanto mayor mejor                         |
 | Tipo escala          | Nominal                         |
 | Tipo medida          | MC = Count                         |
@@ -49,9 +49,9 @@
 
 | Nombre medida 5      | Número de características ISO/IEC 25000						  |
 |----------------------|--------------------------|
-| Propósito            | ¿Con cuantas caracteristicas ISO/IEC 25000 cuenta?                         |
-| Método de aplicación | Contar cuantas caracteristicas ISO/IEC 25000 tiene                         |
-| Medición fórmula     | X = CI<br>CI = Numero de caracteristicas ISO/IEC 25000                         |
+| Propósito            | ¿Con cuántas características ISO/IEC 25000 cuenta?                         |
+| Método de aplicación | Contar cuantas características ISO/IEC 25000 tiene                         |
+| Medición fórmula     | X = CI<br>CI = Número de características ISO/IEC 25000                         |
 | Interpretación       | 0 <= X => 8                         |
 | Tipo escala          | Absoluto                        |
 | Tipo medida          | CI = Count                         |
@@ -73,9 +73,9 @@
 
 | Nombre medida 7      | Exportación de resultados  (cvs/html/xml)			  |
 |----------------------|--------------------------|
-| Propósito            | ¿En cuantos formatos nos permite exportar?                        |
+| Propósito            | ¿En cuántos formatos nos permite exportar?                        |
 | Método de aplicación | Contar en cuantos formatos nos permite exportar                         |
-| Medición fórmula     | X = E.<br> E = Numero de formatos de exportacion                         |
+| Medición fórmula     | X = E.<br> E = Número de formatos de exportación                         |
 | Interpretación       | 0 <= X => 3. Cuanto mayor mejor                         |
 | Tipo escala          | Nominal                         |
 | Tipo medida          | E = Count                         |
@@ -85,9 +85,9 @@
 
 | Nombre medida 8      | Número de indicadores gráficos con los que trabaja			  |
 |----------------------|--------------------------|
-| Propósito            | ¿Con cuanto indicadores graficos cuenta la herramienta?                       |
-| Método de aplicación | Contar los indicadores graficos                         |
-| Medición fórmula     | X = IG.<br> IG = Numero de indicadores graficos                         |
+| Propósito            | ¿Con cuántos indicadores gráficos cuenta la herramienta?                       |
+| Método de aplicación | Contar los indicadores gráficos                         |
+| Medición fórmula     | X = IG.<br> IG = Número de indicadores gráficos                         |
 | Interpretación       | 0 <= X. Cuanto mayor mejor                         |
 | Tipo escala          | Absoluto                         |
 | Tipo medida          | IG = Count                         |

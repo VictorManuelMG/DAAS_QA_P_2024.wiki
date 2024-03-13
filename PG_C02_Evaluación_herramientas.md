@@ -1,11 +1,15 @@
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
-| Nombre medida1	         |        | 	     |		        |	        | 
-| Nombre medida2	         |        | 	     |		        |	        | 
-| Nombre medida3	         |        | 	     |		        |	        | 
-| Nombre medida4	         |        | 	     |		        |	        | 
-| Nombre medida5	         |        | 	     |		        |	        | 
-| Nombre medida6	         |        | 	     |		        |	        | 
-| Nombre medida7	         |        | 	     |		        |	        | 
+| Lenguaje de programación sobre los que trabajan	         |        | 	     |		        |	        | 
+|Integración con repositorios de gestión de proyectos	         |        | 	     |		        |	        | 
+| Herramienta independiente o sólo accesible desde servicio on cloud	         |        | 	     |		        |	        | 
+| Número de métricas de código que calcula	         |        | 	     |		        |	        | 
+| Número de características ISO/IEC 25000	         |        | 	     |		        |	        | 
+|Configuración de reglas/issue/heurísticas de calidad	         |        | 	     |		        |	        | 
+| Exportación de resultados (cvs/html/xml)         |        | 	     |		        |	        | 
+|Número de indicadores gráficos con los que trabaja        |        | 	     |		        |	        | 
+|¿Qué tipo de licencia tiene la aplicación?        |        | 	     |		        |	        | 
+
+
 
 ** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 

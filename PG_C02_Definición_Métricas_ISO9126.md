@@ -11,7 +11,7 @@
 
 <br>
 
-| Nombre medida 2      | Integración con repositorios de gestión de proyectos(Github, Bitbucket, GitLab) 					  |
+| Nombre medida 2      | Integración con repositorios de gestión de proyectos (Github, Bitbucket, GitLab) 					  |
 |----------------------|--------------------------|
 | Propósito            | ¿Cuántas funcionalidades tiene para la integración?                       |
 | Método de aplicación | Contar las funcionalidades para la integración                         |

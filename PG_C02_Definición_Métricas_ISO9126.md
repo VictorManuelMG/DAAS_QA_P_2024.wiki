@@ -13,7 +13,7 @@
 
 | Nombre medida 2      | Integración con repositorios de gestión de proyectos						  |
 |----------------------|--------------------------|
-| Propósito            | ¿Cuántas funcionalidades tiene para la integración?                         |
+| Propósito            | ¿Cuántas funcionalidades tiene para la integración? (Github, Bitbucket, GitLab)                       |
 | Método de aplicación | Contar las funcionalidades para la integración                         |
 | Medición fórmula     | X = F.<br> F = Número de funcionalidades                         |
 | Interpretación       | 0 <= X. Cuanto mayor mejor                         |
@@ -35,7 +35,7 @@
 
 <br>
 
-| Nombre medida 4      | Número de métricas de código que calcula						  |
+| Nombre medida 4      | Número de métricas de código que calcula (Lines of Code, Bugs Vulnerabilities, Code Smell, Coverage, Duplications)						  |
 |----------------------|--------------------------|
 | Propósito            | ¿Cuántas métricas de código tiene?                         |
 | Método de aplicación | Contar el número de métricas de código                         |

@@ -1,14 +1,14 @@
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
-| Lenguaje de programación sobre los que trabajan	         |    [49](https://docs.codacy.com/getting-started/supported-languages-and-tools/)      | 	    [9](https://hub.codebeat.co/docs/language-supported) |	   [11](https://docs.codeclimate.com/docs/supported-languages-for-maintainability)     |	        | 
-|Integración con repositorios de gestión de proyectos	         |        | [3](https://hub.codebeat.co/docs/linking-with-githubbitbucket#unlinking-your-githubbitbucket-account)	     |	[1](https://docs.codeclimate.com/docs/getting-started-with-code-climate)        |	        | 
-| Herramienta independiente o sólo accesible desde servicio on cloud	         |        | 	False     |	False        |	        | 
-| Número de métricas de código que calcula	         |        | 	6     |		        |	        | 
-| Número de características ISO/IEC 25000	         |        | [5](https://hub.codebeat.co/docs/software-quality-metrics)	     |		        |	        | 
-|Configuración de reglas/issue/heurísticas de calidad	         |        | 	[True](https://hub.codebeat.co/docs/metrics-customization)     |		        |	        | 
-| Exportación de resultados (cvs/html/xml)         |        | 	 0    |		        |	        | 
-|Número de indicadores gráficos con los que trabaja        |        | 1	     |		        |	        | 
-|¿Qué tipo de licencia tiene la aplicación?        |        | 	[True]( https://hub.codebeat.co/docs/free-vs-paid-account)     |		[True](https://docs.codeclimate.com/docs/open-source-free)        |	        | 
+| Lenguaje de programación sobre los que trabajan	         |    [49](https://docs.codacy.com/getting-started/supported-languages-and-tools/)      | 	    [9](https://hub.codebeat.co/docs/language-supported) |	   [11](https://docs.codeclimate.com/docs/supported-languages-for-maintainability)     |	[33](https://docs.sonarsource.com/sonarcloud/advanced-setup/languages/overview/)        | 
+|Integración con repositorios de gestión de proyectos	         |        | [3](https://hub.codebeat.co/docs/linking-with-githubbitbucket#unlinking-your-githubbitbucket-account)	     |	[1](https://docs.codeclimate.com/docs/getting-started-with-code-climate)        |	[7]( https://docs.sonarsource.com/sonarcloud/advanced-setup/monorepo-support/)| 
+| Herramienta independiente o sólo accesible desde servicio on cloud	         |        | 	False     |	False        |	   [True](https://www.sonarsource.com/products/sonarqube/downloads/)   | 
+| Número de métricas de código que calcula	         |        | 	6     |		        |	 55       | 
+| Número de características ISO/IEC 25000	         |        | [5](https://hub.codebeat.co/docs/software-quality-metrics)	     |		        |	   8     | 
+|Configuración de reglas/issue/heurísticas de calidad	         |        | 	[True](https://hub.codebeat.co/docs/metrics-customization)     |		        |	True        | 
+| Exportación de resultados (cvs/html/xml)         |        | 	 0    |		        |	[3](https://community.sonarsource.com/t/download-pdf-reports-sonarcloud/9270/3)        | 
+|Número de indicadores gráficos con los que trabaja        |        | 1	     |		        |	55        | 
+|¿Qué tipo de licencia tiene la aplicación?        |        | 	[True]( https://hub.codebeat.co/docs/free-vs-paid-account)     |		[True](https://docs.codeclimate.com/docs/open-source-free)        |	  [True](https://www.sonarsource.com/open-source-editions/#:~:text=SonarQube%20Community%20Edition%20is%20open,access%20to%20all%20the%20features.)     | 
 
 
 

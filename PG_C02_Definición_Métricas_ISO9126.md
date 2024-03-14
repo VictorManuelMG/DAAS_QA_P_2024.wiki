@@ -13,8 +13,8 @@
 
 | Nombre medida 2      | Integración con repositorios de gestión de proyectos (Github, Bitbucket, GitLab) 					  |
 |----------------------|--------------------------|
-| Propósito            | ¿Cuántas funcionalidades tiene para la integración?                       |
-| Método de aplicación | Contar las funcionalidades para la integración                         |
+| Propósito            | ¿Cuántos repositorios de gestion de proyectos tiene para la integración?                       |
+| Método de aplicación | Contar los respositorios con los que cuenta para la integración                         |
 | Medición fórmula     | X = F.<br> F = Número de funcionalidades                         |
 | Interpretación       | 0 <= X. Cuanto mayor mejor                         |
 | Tipo escala          | Nominal                         |
@@ -52,7 +52,7 @@
 | Propósito            | ¿Con cuántas características ISO/IEC 25000 cuenta?                         |
 | Método de aplicación | Contar cuantas características ISO/IEC 25000 tiene                         |
 | Medición fórmula     | X = CI<br>CI = Número de características ISO/IEC 25000                         |
-| Interpretación       | 0 <= X => 8                         |
+| Interpretación       | 0 <= X <= 8                         |
 | Tipo escala          | Absoluto                        |
 | Tipo medida          | CI = Count                         |
 | Fuente de medición   | Manual de la herramienta                         |
@@ -76,7 +76,7 @@
 | Propósito            | ¿En cuántos formatos nos permite exportar?                        |
 | Método de aplicación | Contar en cuantos formatos nos permite exportar                         |
 | Medición fórmula     | X = E.<br> E = Número de formatos de exportación                         |
-| Interpretación       | 0 <= X => 3. Cuanto mayor mejor                         |
+| Interpretación       | 0 <= X <= 3. Cuanto mayor mejor                         |
 | Tipo escala          | Nominal                         |
 | Tipo medida          | E = Count                         |
 | Fuente de medición   | Herramienta             |

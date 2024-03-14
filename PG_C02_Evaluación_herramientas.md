@@ -1,6 +1,6 @@
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
-| Lenguaje de programación sobre los que trabajan	         |        | 	     |		        |	        | 
+| Lenguaje de programación sobre los que trabajan	         |        | 	     |	   11     |	        | 
 |Integración con repositorios de gestión de proyectos	         |        | 	     |		        |	        | 
 | Herramienta independiente o sólo accesible desde servicio on cloud	         |        | 	     |		        |	        | 
 | Número de métricas de código que calcula	         |        | 	     |		        |	        | 

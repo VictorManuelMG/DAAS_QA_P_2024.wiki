@@ -8,7 +8,7 @@
 |Configuración de reglas/issue/heurísticas de calidad	         |    [True](https://docs.codacy.com/repositories-configure/codacy-configuration-file/)    | 	[True](https://hub.codebeat.co/docs/metrics-customization)     |	True	        |	True        | 
 | Exportación de resultados (cvs/html/xml)         |        | 	 0    |		0        |	[3](https://community.sonarsource.com/t/download-pdf-reports-sonarcloud/9270/3)        | 
 |Número de indicadores gráficos con los que trabaja        |        | [1](https://github.com/VictorManuelMG/DAAS_QA_P_2024/wiki/Explicaciones)	     |		        |	55        | 
-|¿Qué tipo de licencia tiene la aplicación?        |     [False](https://docs.codacy.com/codacy-api/using-the-codacy-api/)   | 	[True]( https://hub.codebeat.co/docs/free-vs-paid-account)     |		[True](https://docs.codeclimate.com/docs/open-source-free)        |	  [True](https://www.sonarsource.com/open-source-editions/#:~:text=SonarQube%20Community%20Edition%20is%20open,access%20to%20all%20the%20features.)     | 
+|¿Qué tipo de licencia tiene la aplicación?        |     [False](https://docs.codacy.com/codacy-api/using-the-codacy-api/)   | 	[False]( https://hub.codebeat.co/docs/free-vs-paid-account)     |		[True](https://docs.codeclimate.com/docs/open-source-free)        |	  [True](https://www.sonarsource.com/open-source-editions/#:~:text=SonarQube%20Community%20Edition%20is%20open,access%20to%20all%20the%20features.)     | 
 
 
 

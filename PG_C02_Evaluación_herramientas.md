@@ -1,8 +1,6 @@
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
 | Lenguaje de programación sobre los que trabajan	         |    [49](https://docs.codacy.com/getting-started/supported-languages-and-tools/)      | 	    [9](https://hub.codebeat.co/docs/language-supported) |	   [11](https://docs.codeclimate.com/docs/supported-languages-for-maintainability)     |	        | 
-
-
 |Integración con repositorios de gestión de proyectos	         |        | [3](https://hub.codebeat.co/docs/linking-with-githubbitbucket#unlinking-your-githubbitbucket-account)	     |	[1](https://docs.codeclimate.com/docs/getting-started-with-code-climate)        |	        | 
 | Herramienta independiente o sólo accesible desde servicio on cloud	         |        | 	False     |	False        |	        | 
 | Número de métricas de código que calcula	         |        | 	[6](https://hub.codebeat.co/docs/metrics-customization)     |		        |	        | 

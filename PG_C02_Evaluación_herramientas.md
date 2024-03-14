@@ -8,7 +8,7 @@
 |Configuración de reglas/issue/heurísticas de calidad	         |        | 	     |		        |	        | 
 | Exportación de resultados (cvs/html/xml)         |        | 	     |		        |	        | 
 |Número de indicadores gráficos con los que trabaja        |        | 	     |		        |	        | 
-|¿Qué tipo de licencia tiene la aplicación?        |        | 	     |		        |	        | 
+|¿Qué tipo de licencia tiene la aplicación?        |        | 	     |		[True](https://docs.codeclimate.com/docs/open-source-free)        |	        | 
 
 
 

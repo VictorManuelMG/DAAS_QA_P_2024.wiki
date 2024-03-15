@@ -97,10 +97,10 @@
 
 | Nombre medida 9      | ¿Qué tipo de licencia tiene la aplicación?			  |
 |----------------------|--------------------------|
-| Propósito            | ¿Tiene licencia de pago o es gratuita?                        |
+| Propósito            | ¿Tiene licencia Open Source ?                        |
 | Método de aplicación | Comprobar el tipo de licencia                         |
 | Medición fórmula     | X = L.<br>L = (True/False)                         |
-| Interpretación       | True si es gratuita y False si es de pago                       |
+| Interpretación       | True si es Open Source y False en caso contrario                       |
 | Tipo escala          | Nominal                         |
 | Tipo medida          | L = Boolean                         |
 | Fuente de medición   | Manual de la herramienta             |

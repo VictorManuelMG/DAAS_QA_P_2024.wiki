@@ -34,7 +34,7 @@ La integración limitada con un solo tipo de repositorio de gestión de proyecto
 
 Permite una personalización profunda a través de la configuración de reglas, issues y heurísticas de calidad, lo cual es fundamental para adaptar la herramienta a las necesidades específicas de cada proyecto. Sin embargo, la ausencia de capacidad para exportar resultados y su naturaleza no open source pueden limitar su utilidad para ciertos usuarios que buscan mayor transparencia y flexibilidad.
 
-Code climate se enfoca principalmente en las características de eficiencia, mantenibilidad y seguridad del codigo recogidas en ISO/IEC 25000, sin embargo, las otras 5 las deja mas de lado
+Code climate se enfoca principalmente en las características de eficiencia, mantenibilidad y seguridad del codigo recogidas en ISO/IEC 25000, sin embargo, las otras 5 las deja mas de lado.
 
 En resumen, Code Climate es una solución robusta para la mejora continua de la calidad del código, diseñada para equipos que valoran la simplicidad, la eficiencia y la integración fluida en entornos de desarrollo basados en la nube.
 

@@ -1,5 +1,13 @@
 ## Conclusiones SonarQube
+SonarQube es una herramienta de análisis potente comparado a otras herramientas con el mismo objetivo, se permite configurar distintos parámetros de análisis para analizar el proyecto objetivo a mayores la creación de reglas personalizadas para la medición del análisis.
 
+La generación de Issues por la propia herramienta señalando el tipo de problema, a que se debe, en que lugar se encuentra este problema, etc..
+
+Incluye una sencilla interfaz grafica para poder comparar distintas métricas disponibles que ofrece la herramienta para facilitar el seguimiento de la evolución del proyecto a lo largo del tiempo, facilitando el uso por parte del usuario.
+
+También incluye badges para integrar en los distintos repositorios compatibles con la herramienta e integración de analizadores externos. 
+
+Por último, recalcar que es una herramienta la cual soporta 33 lenguajes de programación y se integra con 7 repositorios distintos.
 
 ## Conclusiones Codebeat
 Para poder realizar una medición de esta herramienta no ha sido suficiente con utilizar la documentación oficial, ya que esta es poco exhaustiva. Añadir que, aunque es una herramienta gratuita hay opción de pago en la cual se permite utilizar repositorios privados.

@@ -9,7 +9,21 @@ Codacy es capaz de integrarse en:
 -[Github](https://docs.codacy.com/repositories-configure/integrations/github-integration/)  
 -[Gitlab](https://docs.codacy.com/repositories-configure/integrations/gitlab-integration/)  
 -[Bitbucket](https://docs.codacy.com/repositories-configure/integrations/bitbucket-integration/)  
--[VisualStudio](https://docs.codacy.com/getting-started/integrating-codacy-with-visual-studio-code/)  
+-[VisualStudio](https://docs.codacy.com/getting-started/integrating-codacy-with-visual-studio-code/) 
+## Número de características ISO/IEC 25000
+En codacy al poder generar tu propios [Coding standards](https://docs.codacy.com/organizations/using-coding-standards/) puedes seguir todas las características del ISO/IEC 25000
+## Exportación de resultados (cvs/html/xml)
+No he encontrado ningun sitio en el que se pueda realizar la exportación 
+## Número de indicadores gráficos con los que trabaja
+En Codacy Contamos con 4 indicadores Graficos:
+-La pagina de la Dashboard
+![image](https://github.com/VictorManuelMG/DAAS_QA_P_2024/assets/114730644/565d59d9-7a8f-4336-9238-2243a629bc20)
+-La pagina de los commits
+![image](https://github.com/VictorManuelMG/DAAS_QA_P_2024/assets/114730644/cd11f023-933b-442e-be46-7095f7cc662b)
+-La pagina de los Files
+![image](https://github.com/VictorManuelMG/DAAS_QA_P_2024/assets/114730644/4fb4fcfe-eeea-44ba-b5eb-f0718fe1699a)
+-La pagina de las Issues
+![image](https://github.com/VictorManuelMG/DAAS_QA_P_2024/assets/114730644/3ea5c391-44a0-4b87-8415-19131e9ca5fa)
 
 
 

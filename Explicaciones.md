@@ -30,6 +30,9 @@ En Codacy Contamos con 4 indicadores Graficos:
 
 
 # Codebeat
+## Número de métricas de código que calcula
+Entre las métricas están la complejidad, duplicidad de código, líneas de código, code coverage, pull request y commits.
+
 ## Número de características ISO/IEC 25000
 Además de las métricas que aparecen en el [manual](https://hub.codebeat.co/docs/software-quality-metrics), hay que incluir otras como usability, y adaptability.
 

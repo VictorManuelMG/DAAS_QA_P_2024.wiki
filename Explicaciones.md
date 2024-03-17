@@ -15,7 +15,7 @@ Codacy es capaz de integrarse en:
 ## Número de características ISO/IEC 25000
 En codacy al poder generar tu propios [Coding standards](https://docs.codacy.com/organizations/using-coding-standards/) puedes seguir todas las características del ISO/IEC 25000
 ## Exportación de resultados (cvs/html/xml)
-No he encontrado ningun sitio en el que se pueda realizar la exportación 
+No he encontrado ningún sitio en el que se pueda realizar la exportación.
 ## Número de indicadores gráficos con los que trabaja
 En Codacy Contamos con 4 indicadores Graficos:
 -La pagina de la Dashboard
@@ -30,11 +30,17 @@ En Codacy Contamos con 4 indicadores Graficos:
 
 
 # Codebeat
+## Herramienta independiente o sólo accesible desde servicio on cloud
+En el caso de codebeat, sólo se encuentra disponible la herramienta on cloud.
+
 ## Número de métricas de código que calcula
 Entre las métricas están la complejidad, duplicidad de código, líneas de código, code coverage, pull request y commits.
 
 ## Número de características ISO/IEC 25000
 Además de las métricas que aparecen en el [manual](https://hub.codebeat.co/docs/software-quality-metrics), hay que incluir otras como usability, y adaptability.
+
+## Exportación de resultados (cvs/html/xml)
+No he encontrado en ningún sitio indicaciones de que la exportación sea posible.
 
 ## Número de indicadores gráficos con los que trabaja
 En el caso de codebeat solo cuenta con la tabla de la pestaña de Namespaces.

@@ -35,3 +35,22 @@ Además de las métricas que aparecen en el [manual](https://hub.codebeat.co/doc
 En el caso de codebeat solo cuenta con la tabla de la pestaña de Namespaces.
 ![image](https://github.com/VictorManuelMG/DAAS_QA_P_2024/assets/116637604/a6c93bb2-2c0e-493c-9fa8-afbce4c50e0a)
 
+# SonarQube
+## Número de métricas de código que calcula
+
+Se puede contar un total aproximado de 55 métricas en las métricas custom de la herramienta.
+![image](https://github.com/VictorManuelMG/DAAS_QA_P_2024/assets/159468555/f610ebfc-003b-42b5-91df-ed636be09963)
+
+## Número de características ISO/IEC 25000
+Las metricas estan mencionadas a lo largo del [manual](https://docs.sonarsource.com/sonarcloud/)
+
+## Configuración de reglas/issue/heurísticas de calidad
+Las issues se pueden modificar al igual que se pueden añadir reglas generadas por el usuario.
+![image](https://github.com/VictorManuelMG/DAAS_QA_P_2024/assets/159468555/bc729558-2e3e-406f-adf2-28c993a8bd25)
+
+## Número de indicadores gráficos con los que trabaja
+Todas las métricas mencionadas anteriormente traen consigo sus propios grafos para poder evaluar la información.
+
+![image](https://github.com/VictorManuelMG/DAAS_QA_P_2024/assets/159468555/b95a12f7-1fc5-440d-a0d9-16df5e8adae6)
+
+

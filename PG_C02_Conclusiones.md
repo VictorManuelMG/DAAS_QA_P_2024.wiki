@@ -40,3 +40,9 @@ En resumen, Code Climate es una solución robusta para la mejora continua de la 
 
 
 ## Conclusión de general 
+Una vez realizado el proceso de caracterización de las distintas herramientas, hemos observado como a pesar de que todas las herramientas son útiles a la hora de realizar un análisis sobre un proyecto dentro de un repositorio no todas cubren igual de bien las distintas métricas.
+
+De entre las cuatro herramientas hemos concluido que SonarQube es la que ofrece una mayor gama de servicios a comparación al resto de herramientas. Pese a no ser la que más lenguajes de programación tiene integrados es la que ofrece una mayor integración con repositorios de gestión de proyectos. Una de las ventajas que ofrece esta herramienta es que es accesible tanto desde oncloud como desde el ordenador. 
+Desde el punto de vista de la parte visual, es la que más indicadores gráficos tiene, y la única que permite la exportación.
+
+Por todo ello, pensamos que es la que mayor adaptabilidad tiene, y que por lo tanto puede ser usada en un mayor número de diferentes proyectos. Por otra parte, también es la que más recursos visuales ofrece, ayudando todo ello a mejorar la comprensión de las medidas obtenidas.

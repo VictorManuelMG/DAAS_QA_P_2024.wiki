@@ -28,7 +28,15 @@ A pesar de todo esto, codacy también presenta una serie de limitaciones, con so
   
 
 ## Conclusiones Code Climate
+Code Climate es una herramienta enfocada en la calidad y mantenibilidad del código, soportando 11 lenguajes de programación. Su funcionamiento exclusivo en la nube favorece la accesibilidad y la simplicidad para los equipos de desarrollo pero es una limitación en caso de no querer depender de un servicio y querer tenerlo en nuestro ordenador
 
+La integración limitada con un solo tipo de repositorio de gestión de proyectos restringe la flexibilidad para equipos que utilizan múltiples plataformas. Cuenta con 7 métricas de código que se pueden quedar un poco escasas si la comparamos con las otras herramientas, aun así nos ofrecen un análisis significativo del código.
+
+Permite una personalización profunda a través de la configuración de reglas, issues y heurísticas de calidad, lo cual es fundamental para adaptar la herramienta a las necesidades específicas de cada proyecto. Sin embargo, la ausencia de capacidad para exportar resultados y su naturaleza no open source pueden limitar su utilidad para ciertos usuarios que buscan mayor transparencia y flexibilidad.
+
+Code climate se enfoca principalmente en las características de eficiencia, mantenibilidad y seguridad del codigo recogidas en ISO/IEC 25000, sin embargo, las otras 5 las deja mas de lado
+
+En resumen, Code Climate es una solución robusta para la mejora continua de la calidad del código, diseñada para equipos que valoran la simplicidad, la eficiencia y la integración fluida en entornos de desarrollo basados en la nube.
 
 
 ## Conclusión de general 

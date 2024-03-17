@@ -4,10 +4,10 @@
 |Integración con repositorios de gestión de proyectos	         |     [4](https://github.com/VictorManuelMG/DAAS_QA_P_2024/wiki/Explicaciones)   | [3](https://hub.codebeat.co/docs/linking-with-githubbitbucket#unlinking-your-githubbitbucket-account)	     |	[1](https://docs.codeclimate.com/docs/getting-started-with-code-climate)        |	[7]( https://docs.sonarsource.com/sonarcloud/advanced-setup/monorepo-support/)| 
 | Herramienta independiente o sólo accesible desde servicio on cloud	      |   [True](https://docs.codacy.com/repositories-configure/local-analysis/client-side-tools/)     | 	False     |	False        |	   [True](https://www.sonarsource.com/products/sonarqube/downloads/)   | 
 | Número de métricas de código que calcula	         |    [5](https://docs.codacy.com/faq/code-analysis/which-metrics-does-codacy-calculate/)    | 	6     |		7        |	 55       | 
-| Número de características ISO/IEC 25000	         |        | [5](https://github.com/VictorManuelMG/DAAS_QA_P_2024/wiki/Explicaciones)	     |		 3       |	   8     | 
+| Número de características ISO/IEC 25000	         |   [8](https://github.com/VictorManuelMG/DAAS_QA_P_2024/wiki/Explicaciones#Codacy)     | [5](https://github.com/VictorManuelMG/DAAS_QA_P_2024/wiki/Explicaciones)	     |		 3       |	   8     | 
 |Configuración de reglas/issue/heurísticas de calidad	         |    [True](https://docs.codacy.com/repositories-configure/codacy-configuration-file/)    | 	[True](https://hub.codebeat.co/docs/metrics-customization)     |	True	        |	True        | 
-| Exportación de resultados (cvs/html/xml)         |        | 	 0    |		0        |	[3](https://community.sonarsource.com/t/download-pdf-reports-sonarcloud/9270/3)        | 
-|Número de indicadores gráficos con los que trabaja        |        | [1](https://github.com/VictorManuelMG/DAAS_QA_P_2024/wiki/Explicaciones)	     |		   3     |	55        | 
+| Exportación de resultados (cvs/html/xml)         |    [0](https://github.com/VictorManuelMG/DAAS_QA_P_2024/wiki/Explicaciones#Codacy)   | 	 0    |		0        |	[3](https://community.sonarsource.com/t/download-pdf-reports-sonarcloud/9270/3)        | 
+|Número de indicadores gráficos con los que trabaja        |    [4](https://github.com/VictorManuelMG/DAAS_QA_P_2024/wiki/Explicaciones#Codacy)    | [1](https://github.com/VictorManuelMG/DAAS_QA_P_2024/wiki/Explicaciones)	     |		   3     |	55        | 
 |¿Qué tipo de licencia tiene la aplicación?        |     [False](https://docs.codacy.com/codacy-api/using-the-codacy-api/)   | 	[False]( https://hub.codebeat.co/docs/free-vs-paid-account)     |		False        |	  [True](https://www.sonarsource.com/open-source-editions/#:~:text=SonarQube%20Community%20Edition%20is%20open,access%20to%20all%20the%20features.)     | 
 
 

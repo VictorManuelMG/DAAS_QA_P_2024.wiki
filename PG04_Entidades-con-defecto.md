@@ -12,8 +12,8 @@ C6: Otras consultas aplicadas para la detección.
 ### Paquetes con defectos
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|    Internal duplication  |     subsistema      |             |   57-737              |                  |                    |
-|   External duplication        |  subsistema         |   tests\com\chess\tests          |     [646](https://github.com/amir650/BlackWidow-Chess/tree/master/tests/com/chess/tests)     |                         |                    |
+|    Internal duplication  |     subsistema      |   tests\com\chess\tests          |   [57-737](https://github.com/amir650/BlackWidow-Chess/tree/master/tests/com/chess/tests)              |   Incode               |                    |
+|   External duplication        |  subsistema         |   tests\com\chess\tests          |     [646](https://github.com/amir650/BlackWidow-Chess/tree/master/tests/com/chess/tests)     |         Incode                |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |

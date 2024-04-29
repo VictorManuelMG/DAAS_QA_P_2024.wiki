@@ -41,7 +41,7 @@ C6: Otras consultas aplicadas para la detección.
 |  long parameter list          |      Clase |    src\com\chess\engine\classic\board |   [427-435]( https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)       |   incode      |                    | 
 |  long parameter list          | Clase          |       src\com\chess\engine\classic\board |    [459-467](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)     |      incode    |                    | 
 |  long parameter list          |      Clase     |    src\com\chess\engine\classic\board        |   [364-374](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)     | incode          |                    | 
-| Speculative Generality | Clase       |  src.com.chess.engine.classic.player.ai.RookStructureAnalyzer.java         | [Toda la clase](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/player/ai/RookStructureAnalyzer.java)        | PMD       |                    |
+| Speculative Generality | Clase       |  src.com.chess.engine.classic.player.ai.RookStructureAnalyzer.java         | [Toda la clase](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/player/ai/RookStructureAnalyzer.java)        | Inspeccion manual       |                    |
 |            |           |             |          |                         |                    |
 
 

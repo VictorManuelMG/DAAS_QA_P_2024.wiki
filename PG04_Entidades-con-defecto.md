@@ -26,17 +26,6 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-**Defectos dentro de clases- Complejidad innecesaria**
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
 |     long code length       |     Clase      |        src\com\chess\engine\bitboards |     [8-…]( https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java)    |                  incode , PMD      |                    |
 |  long parameter list          |      Clase |    src\com\chess\engine\classic\board |   [427-435]( https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)       |   incode      |                    | 
 |  long parameter list          | Clase          |       src\com\chess\engine\classic\board |    [459-467](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)     |      incode    |                    | 
@@ -45,6 +34,16 @@ C6: Otras consultas aplicadas para la detección.
 |            |           |             |          |                         |                    |
 
 
+**Defectos dentro de clases- Complejidad innecesaria**
+
+|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
+|------------|-----------|-------------|----------|-------------------------|--------------------|
+|            |           |             |          |                         |                    |
+|            |           |             |          |                         |                    |
+|            |           |             |          |                         |                    |
+|            |           |             |          |                         |                    |
+|            |           |             |          |                         |                    |
+|            |           |             |          |                         |                    |
 
 **Defectos dentro de clases -  Duplicación**
 
